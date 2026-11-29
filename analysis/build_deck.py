@@ -45,19 +45,19 @@ def main():
               "<p>Spending on motorway engineering structures rose from €1.10 bn in 2020 to €1.45 bn in 2024. The Sondervermögen added €2.42 bn for bridges in 2025.</p>"
               "<p>By area 2024 beat the target (395,000 m²) because large bridges went first. The ministry blames the 2025 drop on the provisional budget.</p></div></div>",
               2, "Drs. 21/2449 (Oct 2025); government answer to MdB Michaelsen (Oct 2026); Bauindustrie Brancheninfo (Jun 2026). *2026 expected."),
-        slide(f"Construction lots draw a median of {fw['median_bids']:g} bids, engineering lots only {fs['median_bids']:g}",
+        slide(f"Engineering lots draw two bids or fewer more than twice as often as construction lots ({B.pct(fs['two_or_less_share'])} against {B.pct(fw['two_or_less_share'])})",
               f'<div class="two"><div><p class=ct>Federal bridge construction lots ({fw["with_bids"]})</p>{B.bid_hist(wb, "a")}'
               f'<p class=k>{B.pct(fw["single_bid_share"])} single bid, {B.pct(fw["two_or_less_share"])} two or fewer</p></div>'
               f'<div><p class=ct>Federal bridge engineering services lots ({fs["with_bids"]})</p>{B.bid_hist(sb, "b")}'
               f'<p class=k>{B.pct(fs["single_bid_share"])} single bid, {B.pct(fs["two_or_less_share"])} two or fewer</p></div></div>'
               "<p class=so>So what: capacity on building sites does not limit the programme. Design, supervision and checks are the thinner market.</p>",
-              3, "TED eForms award notices, buyers Autobahn GmbH and DEGES, procedures with a call for competition. Grey = one or two bids."),
+              3, "TED eForms award notices, buyers Autobahn GmbH and DEGES, open procedures only (in negotiated ones the buyer may cap invitations). Grey = one or two bids. Two-proportion test z = " + f"{R['two_or_less_test']['z']:.1f}" + "."),
         slide("Competition did not thin out while the number of awards changed",
               f'<div class="two"><div><p class=ct>Federal bridge construction lots awarded per quarter</p>{B.quarter_chart()}</div>'
               '<div><table><thead><tr><th>Year</th><th class=num>Works lots</th><th class=num>Median bids</th><th class=num>1 bid</th>'
               '<th class=num>Services lots</th><th class=num>Median bids</th><th class=num>≤ 2 bids</th></tr></thead>'
               f"<tbody>{by_year}</tbody></table>"
-              "<p class=k>2026 to 25 November. TED mainly holds projects above the EU threshold (€5.4 m for works since 2026).</p></div></div>",
+              f"<p class=k>2026 to {R['scope']['last']}. TED mainly holds projects above the EU threshold (€5.4 m for works since 2026).</p></div></div>",
               4, "TED eForms award notices, own analysis (analysis/analyze.py)."),
         slide("The 2027 budget moves part of the bridge money onto a borrowing law that is not passed yet",
               f'<div class="two"><div>{B.funding_chart(s)}</div><div class=txt>'
@@ -70,13 +70,13 @@ def main():
         slide(f"The market is fragmented: {R['federal_winner_count']} groups won federal lots, the top five {B.pct(R['federal_top5_count_share'])}",
               f'<div class="two"><div>{B.winners_table()}</div><div class=txt>'
               "<p>The Autobahn GmbH masks award values (−1), so shares count lots.</p>"
-              "<p>Large groups win the big replacement builds; regional mid-sized firms win the rest.</p>"
+              "<p>Traffic safety and monitoring lots are left out of the ranking.</p>"
               "<p>A buy-and-build case cannot rely on scarce capacity raising prices. It needs its own logic, for example regional density, a bridge specialism or planning-and-build bids.</p></div></div>",
               6, "TED eForms award notices; subsidiaries grouped by name (STRABAG incl. Züblin)."),
         slide("What a buyer should underwrite, and the indicator to watch from January 2027",
-              "<div class=two><div class=txt><p><b>Bridge contractor.</b> Underwrite order intake on federal award flow, not on the 8,000 bridges that need work. Check how much of the backlog is replacement builds signed before 2027.</p>"
+              "<div class=two><div class=txt><p><b>Bridge contractor.</b> Underwrite order intake on federal award flow, not on the 8,000 motorway bridge structures that need work in the long run. Check how much of the backlog is replacement builds signed before 2027.</p>"
               "<p><b>Engineering firm.</b> Thinner competition makes price and selection power more plausible. Planning comes first, so a stop in new projects shows here first.</p>"
-              f"<p><b>Indicator.</b> Federal bridge construction awards on TED per quarter. 2026 averaged {s['q_avg_2026']:.0f}. Near {s['q_stress']:.0f} in the first half of 2027 means the stress case.</p></div>"
+              f"<p><b>Indicator.</b> Federal bridge construction awards on TED per quarter. Q1 to Q3 2026 averaged {s['q_avg_2026']:.0f}. Near {s['q_stress']:.0f} in the first half of 2027 means the stress case.</p></div>"
               "<div class=txt><p><b>Not validated yet.</b> TED misses most work below the EU threshold. Bid counts measure competition, not margins. The bridge share of the cut is an assumption. "
               "No interviews with contractors, engineering firms or the Autobahn GmbH yet.</p>"
               "<p><b>Next steps.</b> Three to five calls with bid managers and Autobahn GmbH branches on how they read the struck commitments; add below-threshold awards from the national portal; rerun quarterly.</p></div></div>",

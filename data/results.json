@@ -1,0 +1,944 @@
+{
+ "scope": {
+  "lots_awarded": 2233,
+  "notices": 1935,
+  "first": "2023-11-02",
+  "last": "2026-11-27"
+ },
+ "by_buyer_type": {
+  "federal motorways (Autobahn GmbH, DEGES)": {
+   "lots": 641,
+   "with_bids": 527,
+   "median_bids": 4.0,
+   "mean_bids": 4.6,
+   "single_bid_share": 0.089,
+   "two_or_less_share": 0.213,
+   "with_value": 94,
+   "value_sum_m": 702.5,
+   "median_value_m": 0.76
+  },
+  "federal waterways": {
+   "lots": 17,
+   "with_bids": 16,
+   "median_bids": 4.0,
+   "mean_bids": 4.25,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.125,
+   "with_value": 6,
+   "value_sum_m": 76.8,
+   "median_value_m": 7.94
+  },
+  "municipal and other": {
+   "lots": 1107,
+   "with_bids": 913,
+   "median_bids": 4.0,
+   "mean_bids": 5.04,
+   "single_bid_share": 0.066,
+   "two_or_less_share": 0.193,
+   "with_value": 640,
+   "value_sum_m": 2422.0,
+   "median_value_m": 0.81
+  },
+  "rail (DB)": {
+   "lots": 284,
+   "with_bids": 231,
+   "median_bids": 4.0,
+   "mean_bids": 4.23,
+   "single_bid_share": 0.113,
+   "two_or_less_share": 0.29,
+   "with_value": 3,
+   "value_sum_m": 50.8,
+   "median_value_m": 0.0
+  },
+  "state road authorities": {
+   "lots": 184,
+   "with_bids": 180,
+   "median_bids": 5.0,
+   "mean_bids": 5.48,
+   "single_bid_share": 0.056,
+   "two_or_less_share": 0.128,
+   "with_value": 135,
+   "value_sum_m": 1379.8,
+   "median_value_m": 1.71
+  }
+ },
+ "by_nature": {
+  "works": {
+   "lots": 1880,
+   "with_bids": 1622,
+   "median_bids": 4.0,
+   "mean_bids": 4.94,
+   "single_bid_share": 0.067,
+   "two_or_less_share": 0.187,
+   "with_value": 818,
+   "value_sum_m": 4601.3,
+   "median_value_m": 1.05
+  },
+  "services": {
+   "lots": 313,
+   "with_bids": 239,
+   "median_bids": 4.0,
+   "mean_bids": 4.27,
+   "single_bid_share": 0.134,
+   "two_or_less_share": 0.314,
+   "with_value": 53,
+   "value_sum_m": 27.3,
+   "median_value_m": 0.21
+  }
+ },
+ "federal_services_by_year": {
+  "2023": {
+   "lots": 29,
+   "with_bids": 15,
+   "median_bids": 5.0,
+   "mean_bids": 5.07,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.267,
+   "with_value": 2,
+   "value_sum_m": 0.4,
+   "median_value_m": 0.18
+  },
+  "2024": {
+   "lots": 96,
+   "with_bids": 70,
+   "median_bids": 4.0,
+   "mean_bids": 4.76,
+   "single_bid_share": 0.171,
+   "two_or_less_share": 0.243,
+   "with_value": 11,
+   "value_sum_m": 5.1,
+   "median_value_m": 0.36
+  },
+  "2025": {
+   "lots": 86,
+   "with_bids": 77,
+   "median_bids": 3.0,
+   "mean_bids": 3.97,
+   "single_bid_share": 0.156,
+   "two_or_less_share": 0.429,
+   "with_value": 23,
+   "value_sum_m": 3.2,
+   "median_value_m": 0.12
+  },
+  "2026": {
+   "lots": 85,
+   "with_bids": 72,
+   "median_bids": 4.0,
+   "mean_bids": 4.0,
+   "single_bid_share": 0.097,
+   "two_or_less_share": 0.264,
+   "with_value": 11,
+   "value_sum_m": 4.9,
+   "median_value_m": 0.4
+  }
+ },
+ "federal_services": {
+  "lots": 296,
+  "with_bids": 234,
+  "median_bids": 4.0,
+  "mean_bids": 4.29,
+  "single_bid_share": 0.132,
+  "two_or_less_share": 0.312,
+  "with_value": 47,
+  "value_sum_m": 13.5,
+  "median_value_m": 0.18
+ },
+ "federal_works": {
+  "lots": 314,
+  "with_bids": 292,
+  "median_bids": 5.0,
+  "mean_bids": 4.85,
+  "single_bid_share": 0.055,
+  "two_or_less_share": 0.134,
+  "with_value": 46,
+  "value_sum_m": 688.7,
+  "median_value_m": 4.86
+ },
+ "two_or_less_test": {
+  "works": [
+   39,
+   292
+  ],
+  "services": [
+   73,
+   234
+  ],
+  "z": 4.97,
+  "p_two_sided": 1e-06
+ },
+ "procedures_federal": {
+  "works neg-w-call": 13,
+  "works neg-wo-call": 3,
+  "works open": 292,
+  "works restricted": 6,
+  "services neg-w-call": 43,
+  "services neg-wo-call": 19,
+  "services open": 234,
+  "services restricted": 0
+ },
+ "federal_works_by_type": {
+  "replacement or new build": {
+   "lots": 163,
+   "with_bids": 145,
+   "median_bids": 5.0,
+   "mean_bids": 5.2,
+   "single_bid_share": 0.028,
+   "two_or_less_share": 0.11,
+   "with_value": 26,
+   "value_sum_m": 193.6,
+   "median_value_m": 3.29
+  },
+  "repair and strengthening": {
+   "lots": 41,
+   "with_bids": 39,
+   "median_bids": 5.0,
+   "mean_bids": 4.69,
+   "single_bid_share": 0.103,
+   "two_or_less_share": 0.128,
+   "with_value": 4,
+   "value_sum_m": 29.8,
+   "median_value_m": 5.79
+  },
+  "monitoring, safety, other": {
+   "lots": 27,
+   "with_bids": 27,
+   "median_bids": 5.0,
+   "mean_bids": 5.04,
+   "single_bid_share": 0.037,
+   "two_or_less_share": 0.074,
+   "with_value": 2,
+   "value_sum_m": 100.5,
+   "median_value_m": 50.25
+  },
+  "other works": {
+   "lots": 83,
+   "with_bids": 81,
+   "median_bids": 4.0,
+   "mean_bids": 4.23,
+   "single_bid_share": 0.086,
+   "two_or_less_share": 0.198,
+   "with_value": 14,
+   "value_sum_m": 364.8,
+   "median_value_m": 26.06
+  }
+ },
+ "federal_works_type_by_year": {
+  "2023": {
+   "replacement or new build": 1,
+   "repair and strengthening": 1,
+   "monitoring, safety, other": 1,
+   "other works": 4
+  },
+  "2024": {
+   "replacement or new build": 58,
+   "repair and strengthening": 9,
+   "monitoring, safety, other": 9,
+   "other works": 24
+  },
+  "2025": {
+   "replacement or new build": 42,
+   "repair and strengthening": 14,
+   "monitoring, safety, other": 10,
+   "other works": 24
+  },
+  "2026": {
+   "replacement or new build": 62,
+   "repair and strengthening": 17,
+   "monitoring, safety, other": 7,
+   "other works": 31
+  }
+ },
+ "federal_by_year": {
+  "2023": {
+   "lots": 7,
+   "with_bids": 7,
+   "median_bids": 6.0,
+   "mean_bids": 5.71,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.0,
+   "with_value": 0,
+   "value_sum_m": 0,
+   "median_value_m": null
+  },
+  "2024": {
+   "lots": 100,
+   "with_bids": 95,
+   "median_bids": 4.0,
+   "mean_bids": 4.65,
+   "single_bid_share": 0.053,
+   "two_or_less_share": 0.179,
+   "with_value": 16,
+   "value_sum_m": 275.7,
+   "median_value_m": 11.08
+  },
+  "2025": {
+   "lots": 90,
+   "with_bids": 81,
+   "median_bids": 5.0,
+   "mean_bids": 5.22,
+   "single_bid_share": 0.062,
+   "two_or_less_share": 0.123,
+   "with_value": 14,
+   "value_sum_m": 238.2,
+   "median_value_m": 5.79
+  },
+  "2026": {
+   "lots": 117,
+   "with_bids": 109,
+   "median_bids": 5.0,
+   "mean_bids": 4.69,
+   "single_bid_share": 0.055,
+   "two_or_less_share": 0.11,
+   "with_value": 16,
+   "value_sum_m": 174.8,
+   "median_value_m": 3.12
+  }
+ },
+ "federal_by_quarter": {
+  "2023Q4": {
+   "lots": 7,
+   "with_bids": 7,
+   "median_bids": 6.0,
+   "mean_bids": 5.71,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.0,
+   "with_value": 0,
+   "value_sum_m": 0,
+   "median_value_m": null
+  },
+  "2024Q1": {
+   "lots": 30,
+   "with_bids": 29,
+   "median_bids": 4.0,
+   "mean_bids": 4.24,
+   "single_bid_share": 0.103,
+   "two_or_less_share": 0.276,
+   "with_value": 4,
+   "value_sum_m": 66.4,
+   "median_value_m": 14.49
+  },
+  "2024Q2": {
+   "lots": 18,
+   "with_bids": 17,
+   "median_bids": 4.0,
+   "mean_bids": 3.71,
+   "single_bid_share": 0.059,
+   "two_or_less_share": 0.294,
+   "with_value": 5,
+   "value_sum_m": 61.2,
+   "median_value_m": 5.11
+  },
+  "2024Q3": {
+   "lots": 25,
+   "with_bids": 25,
+   "median_bids": 5.0,
+   "mean_bids": 5.36,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.04,
+   "with_value": 1,
+   "value_sum_m": 84.7,
+   "median_value_m": 84.67
+  },
+  "2024Q4": {
+   "lots": 27,
+   "with_bids": 24,
+   "median_bids": 5.0,
+   "mean_bids": 5.08,
+   "single_bid_share": 0.042,
+   "two_or_less_share": 0.125,
+   "with_value": 6,
+   "value_sum_m": 63.4,
+   "median_value_m": 11.08
+  },
+  "2025Q1": {
+   "lots": 22,
+   "with_bids": 20,
+   "median_bids": 4.5,
+   "mean_bids": 4.65,
+   "single_bid_share": 0.1,
+   "two_or_less_share": 0.25,
+   "with_value": 6,
+   "value_sum_m": 142.8,
+   "median_value_m": 5.92
+  },
+  "2025Q2": {
+   "lots": 26,
+   "with_bids": 23,
+   "median_bids": 6.0,
+   "mean_bids": 5.91,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.043,
+   "with_value": 4,
+   "value_sum_m": 45.7,
+   "median_value_m": 3.93
+  },
+  "2025Q3": {
+   "lots": 15,
+   "with_bids": 14,
+   "median_bids": 4.5,
+   "mean_bids": 4.64,
+   "single_bid_share": 0.071,
+   "two_or_less_share": 0.071,
+   "with_value": 1,
+   "value_sum_m": 2.3,
+   "median_value_m": 2.29
+  },
+  "2025Q4": {
+   "lots": 27,
+   "with_bids": 24,
+   "median_bids": 6.0,
+   "mean_bids": 5.38,
+   "single_bid_share": 0.083,
+   "two_or_less_share": 0.125,
+   "with_value": 3,
+   "value_sum_m": 47.4,
+   "median_value_m": 9.68
+  },
+  "2026Q1": {
+   "lots": 40,
+   "with_bids": 38,
+   "median_bids": 4.0,
+   "mean_bids": 4.21,
+   "single_bid_share": 0.079,
+   "two_or_less_share": 0.132,
+   "with_value": 6,
+   "value_sum_m": 70.2,
+   "median_value_m": 8.94
+  },
+  "2026Q2": {
+   "lots": 22,
+   "with_bids": 22,
+   "median_bids": 5.0,
+   "mean_bids": 5.23,
+   "single_bid_share": 0.045,
+   "two_or_less_share": 0.091,
+   "with_value": 3,
+   "value_sum_m": 73.1,
+   "median_value_m": 2.74
+  },
+  "2026Q3": {
+   "lots": 34,
+   "with_bids": 30,
+   "median_bids": 4.0,
+   "mean_bids": 4.53,
+   "single_bid_share": 0.033,
+   "two_or_less_share": 0.1,
+   "with_value": 4,
+   "value_sum_m": 23.1,
+   "median_value_m": 4.11
+  },
+  "2026Q4": {
+   "lots": 21,
+   "with_bids": 19,
+   "median_bids": 5.0,
+   "mean_bids": 5.26,
+   "single_bid_share": 0.053,
+   "two_or_less_share": 0.105,
+   "with_value": 3,
+   "value_sum_m": 8.5,
+   "median_value_m": 2.63
+  }
+ },
+ "all_by_year": {
+  "2023": {
+   "lots": 75,
+   "with_bids": 57,
+   "median_bids": 5.0,
+   "mean_bids": 4.95,
+   "single_bid_share": 0.07,
+   "two_or_less_share": 0.228,
+   "with_value": 16,
+   "value_sum_m": 82.7,
+   "median_value_m": 2.72
+  },
+  "2024": {
+   "lots": 663,
+   "with_bids": 577,
+   "median_bids": 4.0,
+   "mean_bids": 4.49,
+   "single_bid_share": 0.097,
+   "two_or_less_share": 0.224,
+   "with_value": 197,
+   "value_sum_m": 835.6,
+   "median_value_m": 0.74
+  },
+  "2025": {
+   "lots": 745,
+   "with_bids": 600,
+   "median_bids": 4.0,
+   "mean_bids": 4.92,
+   "single_bid_share": 0.082,
+   "two_or_less_share": 0.215,
+   "with_value": 330,
+   "value_sum_m": 1473.7,
+   "median_value_m": 0.87
+  },
+  "2026": {
+   "lots": 750,
+   "with_bids": 633,
+   "median_bids": 5.0,
+   "mean_bids": 5.1,
+   "single_bid_share": 0.054,
+   "two_or_less_share": 0.172,
+   "with_value": 335,
+   "value_sum_m": 2239.8,
+   "median_value_m": 0.96
+  }
+ },
+ "federal_by_size": {
+  "< €1m": {
+   "lots": 6,
+   "with_bids": 6,
+   "median_bids": 4.0,
+   "mean_bids": 4.0,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.167,
+   "with_value": 6,
+   "value_sum_m": 3.9,
+   "median_value_m": 0.67
+  },
+  "€1m to 5m": {
+   "lots": 18,
+   "with_bids": 18,
+   "median_bids": 4.0,
+   "mean_bids": 4.56,
+   "single_bid_share": 0.111,
+   "two_or_less_share": 0.111,
+   "with_value": 18,
+   "value_sum_m": 47.1,
+   "median_value_m": 2.31
+  },
+  "€5m to 20m": {
+   "lots": 9,
+   "with_bids": 9,
+   "median_bids": 3.0,
+   "mean_bids": 3.22,
+   "single_bid_share": 0.222,
+   "two_or_less_share": 0.333,
+   "with_value": 9,
+   "value_sum_m": 96.6,
+   "median_value_m": 9.68
+  },
+  "≥ €20m": {
+   "lots": 13,
+   "with_bids": 13,
+   "median_bids": 3.0,
+   "mean_bids": 3.92,
+   "single_bid_share": 0.0,
+   "two_or_less_share": 0.154,
+   "with_value": 13,
+   "value_sum_m": 541.1,
+   "median_value_m": 29.4
+  },
+  "value not published": {
+   "lots": 268,
+   "with_bids": 246,
+   "median_bids": 5.0,
+   "mean_bids": 5.0,
+   "single_bid_share": 0.049,
+   "two_or_less_share": 0.126,
+   "with_value": 0,
+   "value_sum_m": 0,
+   "median_value_m": null
+  }
+ },
+ "all_by_size": {
+  "< €1m": {
+   "lots": 460,
+   "with_bids": 436,
+   "median_bids": 4.0,
+   "mean_bids": 5.07,
+   "single_bid_share": 0.076,
+   "two_or_less_share": 0.218,
+   "with_value": 460,
+   "value_sum_m": 167.9,
+   "median_value_m": 0.31
+  },
+  "€1m to 5m": {
+   "lots": 254,
+   "with_bids": 235,
+   "median_bids": 5.0,
+   "mean_bids": 5.28,
+   "single_bid_share": 0.06,
+   "two_or_less_share": 0.153,
+   "with_value": 254,
+   "value_sum_m": 604.1,
+   "median_value_m": 2.08
+  },
+  "€5m to 20m": {
+   "lots": 123,
+   "with_bids": 110,
+   "median_bids": 4.0,
+   "mean_bids": 5.15,
+   "single_bid_share": 0.045,
+   "two_or_less_share": 0.136,
+   "with_value": 123,
+   "value_sum_m": 1120.0,
+   "median_value_m": 7.89
+  },
+  "≥ €20m": {
+   "lots": 41,
+   "with_bids": 33,
+   "median_bids": 3.0,
+   "mean_bids": 4.36,
+   "single_bid_share": 0.03,
+   "two_or_less_share": 0.182,
+   "with_value": 41,
+   "value_sum_m": 2739.9,
+   "median_value_m": 35.0
+  },
+  "value not published": {
+   "lots": 1355,
+   "with_bids": 1053,
+   "median_bids": 4.0,
+   "mean_bids": 4.64,
+   "single_bid_share": 0.085,
+   "two_or_less_share": 0.217,
+   "with_value": 0,
+   "value_sum_m": 0,
+   "median_value_m": null
+  }
+ },
+ "federal_by_procedure": {
+  "neg-w-call": {
+   "lots": 13,
+   "with_bids": 0,
+   "median_bids": null,
+   "mean_bids": null,
+   "single_bid_share": null,
+   "two_or_less_share": null,
+   "with_value": 0,
+   "value_sum_m": 0,
+   "median_value_m": null
+  },
+  "neg-wo-call": {
+   "lots": 3,
+   "with_bids": 0,
+   "median_bids": null,
+   "mean_bids": null,
+   "single_bid_share": null,
+   "two_or_less_share": null,
+   "with_value": 0,
+   "value_sum_m": 0,
+   "median_value_m": null
+  },
+  "open": {
+   "lots": 292,
+   "with_bids": 292,
+   "median_bids": 5.0,
+   "mean_bids": 4.85,
+   "single_bid_share": 0.055,
+   "two_or_less_share": 0.134,
+   "with_value": 46,
+   "value_sum_m": 688.7,
+   "median_value_m": 4.86
+  },
+  "restricted": {
+   "lots": 6,
+   "with_bids": 0,
+   "median_bids": null,
+   "mean_bids": null,
+   "single_bid_share": null,
+   "two_or_less_share": null,
+   "with_value": 0,
+   "value_sum_m": 0,
+   "median_value_m": null
+  }
+ },
+ "spread": {
+  "n": 182,
+  "median_high_over_low": 1.343
+ },
+ "award_vs_estimate": {
+  "n": 70,
+  "median": 0.943,
+  "share_above_estimate": 0.3
+ },
+ "federal_winners_top": [
+  {
+   "group": "STRABAG group",
+   "lots": 23.5,
+   "value_m": 190.6,
+   "value_share": 0.324,
+   "count_share": 0.0819
+  },
+  {
+   "group": "Max Bögl",
+   "lots": 12.2,
+   "value_m": 25.3,
+   "value_share": 0.0431,
+   "count_share": 0.0425
+  },
+  {
+   "group": "Bickhardt Bau",
+   "lots": 10.8,
+   "value_m": 89.0,
+   "value_share": 0.1512,
+   "count_share": 0.0377
+  },
+  {
+   "group": "Eiffage",
+   "lots": 10.5,
+   "value_m": 0.0,
+   "value_share": 0.0,
+   "count_share": 0.0366
+  },
+  {
+   "group": "Leonhard Weiss",
+   "lots": 9.5,
+   "value_m": 4.8,
+   "value_share": 0.0081,
+   "count_share": 0.0331
+  },
+  {
+   "group": "Amand Bau NRW",
+   "lots": 7.5,
+   "value_m": 0.0,
+   "value_share": 0.0,
+   "count_share": 0.0261
+  },
+  {
+   "group": "Johann Bunte",
+   "lots": 7.0,
+   "value_m": 50.0,
+   "value_share": 0.085,
+   "count_share": 0.0244
+  },
+  {
+   "group": "Josef Rädlinger Ingenieurbau",
+   "lots": 7.0,
+   "value_m": 0.0,
+   "value_share": 0.0,
+   "count_share": 0.0244
+  },
+  {
+   "group": "VINCI/Eurovia",
+   "lots": 6.0,
+   "value_m": 0.0,
+   "value_share": 0.0,
+   "count_share": 0.0209
+  },
+  {
+   "group": "Echterhoff",
+   "lots": 5.8,
+   "value_m": 0.0,
+   "value_share": 0.0,
+   "count_share": 0.0203
+  },
+  {
+   "group": "Matthäi",
+   "lots": 5.5,
+   "value_m": 22.4,
+   "value_share": 0.0381,
+   "count_share": 0.0192
+  },
+  {
+   "group": "AVS Verkehrssicherung",
+   "lots": 5.0,
+   "value_m": 1.3,
+   "value_share": 0.0023,
+   "count_share": 0.0174
+  },
+  {
+   "group": "Dallmann",
+   "lots": 4.5,
+   "value_m": 69.2,
+   "value_share": 0.1177,
+   "count_share": 0.0157
+  },
+  {
+   "group": "Implenia",
+   "lots": 4.3,
+   "value_m": 0.0,
+   "value_share": 0.0,
+   "count_share": 0.0151
+  },
+  {
+   "group": "OST BAU; Osterburger Straßen-, Tief- und Hochbau",
+   "lots": 4.0,
+   "value_m": 12.7,
+   "value_share": 0.0216,
+   "count_share": 0.0139
+  }
+ ],
+ "federal_winner_count": 152,
+ "federal_hhi_value": 1580,
+ "federal_top5_value_share": 0.721,
+ "federal_top5_count_share": 0.232,
+ "federal_hhi_count": 199,
+ "federal_works_winner_published": 0.994,
+ "federal_value_total_m": 588.2,
+ "federal_big_winners": [
+  {
+   "group": "STRABAG group",
+   "lots": 4.5,
+   "value_m": 190.6,
+   "value_share": 0.3522,
+   "count_share": 0.3462
+  },
+  {
+   "group": "Bickhardt Bau",
+   "lots": 3.5,
+   "value_m": 89.0,
+   "value_share": 0.1644,
+   "count_share": 0.2692
+  },
+  {
+   "group": "Dallmann",
+   "lots": 1.0,
+   "value_m": 69.2,
+   "value_share": 0.1279,
+   "count_share": 0.0769
+  },
+  {
+   "group": "Johann Bunte",
+   "lots": 1.0,
+   "value_m": 31.0,
+   "value_share": 0.0572,
+   "count_share": 0.0769
+  },
+  {
+   "group": "BG AMAND Bau Sachsen / Kemna Bau Ost",
+   "lots": 1.0,
+   "value_m": 25.0,
+   "value_share": 0.0463,
+   "count_share": 0.0769
+  },
+  {
+   "group": "Leonhard Weiss",
+   "lots": 0.5,
+   "value_m": 49.9,
+   "value_share": 0.0923,
+   "count_share": 0.0385
+  },
+  {
+   "group": "ZSB Zwickauer Sonderstahlbau",
+   "lots": 0.5,
+   "value_m": 49.9,
+   "value_share": 0.0923,
+   "count_share": 0.0385
+  },
+  {
+   "group": "Dr. Fink-Stauf",
+   "lots": 0.5,
+   "value_m": 18.2,
+   "value_share": 0.0337,
+   "count_share": 0.0385
+  },
+  {
+   "group": "Max Bögl",
+   "lots": 0.5,
+   "value_m": 18.2,
+   "value_share": 0.0337,
+   "count_share": 0.0385
+  }
+ ],
+ "federal_big_lots": 13,
+ "all_winners_top": [
+  {
+   "group": "not published",
+   "lots": 186.0,
+   "value_m": 0.7,
+   "value_share": 0.0001,
+   "count_share": 0.0833
+  },
+  {
+   "group": "STRABAG group",
+   "lots": 96.1,
+   "value_m": 469.2,
+   "value_share": 0.1013,
+   "count_share": 0.043
+  },
+  {
+   "group": "Leonhard Weiss",
+   "lots": 49.0,
+   "value_m": 192.6,
+   "value_share": 0.0416,
+   "count_share": 0.0219
+  },
+  {
+   "group": "Eiffage",
+   "lots": 35.0,
+   "value_m": 295.9,
+   "value_share": 0.0639,
+   "count_share": 0.0157
+  },
+  {
+   "group": "SEH Engineering",
+   "lots": 29.7,
+   "value_m": 12.0,
+   "value_share": 0.0026,
+   "count_share": 0.0133
+  },
+  {
+   "group": "VINCI/Eurovia",
+   "lots": 24.3,
+   "value_m": 539.5,
+   "value_share": 0.1165,
+   "count_share": 0.0109
+  },
+  {
+   "group": "Bickhardt Bau",
+   "lots": 24.3,
+   "value_m": 128.4,
+   "value_share": 0.0277,
+   "count_share": 0.0109
+  },
+  {
+   "group": "Max Bögl",
+   "lots": 22.2,
+   "value_m": 330.7,
+   "value_share": 0.0714,
+   "count_share": 0.0099
+  },
+  {
+   "group": "PORR",
+   "lots": 22.0,
+   "value_m": 82.3,
+   "value_share": 0.0178,
+   "count_share": 0.0099
+  },
+  {
+   "group": "Echterhoff",
+   "lots": 20.3,
+   "value_m": 14.9,
+   "value_share": 0.0032,
+   "count_share": 0.0091
+  },
+  {
+   "group": "Gerken",
+   "lots": 19.0,
+   "value_m": 0.8,
+   "value_share": 0.0002,
+   "count_share": 0.0085
+  },
+  {
+   "group": "Matthäi",
+   "lots": 18.8,
+   "value_m": 90.8,
+   "value_share": 0.0196,
+   "count_share": 0.0084
+  },
+  {
+   "group": "Implenia",
+   "lots": 16.3,
+   "value_m": 45.1,
+   "value_share": 0.0097,
+   "count_share": 0.0073
+  },
+  {
+   "group": "Wayss & Freytag Ingenieurbau",
+   "lots": 16.0,
+   "value_m": 41.7,
+   "value_share": 0.009,
+   "count_share": 0.0072
+  },
+  {
+   "group": "Peter Gross Infrastruktur",
+   "lots": 15.8,
+   "value_m": 5.4,
+   "value_share": 0.0012,
+   "count_share": 0.0071
+  }
+ ]
+}

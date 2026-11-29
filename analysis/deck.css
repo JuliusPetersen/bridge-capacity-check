@@ -1,0 +1,26 @@
+@page { size: 1280px 720px; margin: 0; }
+:root { --steel:#2a5d8f; --steel-2:#8fb0cf; --concrete:#a3abaf; --ink:#1d2529; --ink-2:#4f5a60; --rule:#d3d8d8; --grid:#e2e5e4; --paper:#ffffff; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Public Sans", Arial, sans-serif; color: var(--ink); }
+.slide { width:1280px; height:720px; padding:52px 64px 40px; position:relative; page-break-after:always; background:#fff; display:flex; flex-direction:column; }
+h2 { font-size:32px; line-height:1.2; margin:0 0 26px; max-width:1100px; font-weight:700; letter-spacing:-0.01em; }
+.slide:first-child h2 { font-size:46px; margin-top:120px; max-width:1050px; }
+.sub { font-size:24px; color:var(--ink-2); margin:0 0 18px; max-width:980px; }
+.sub2 { font-size:18px; color:var(--ink-2); max-width:980px; }
+.author { position:absolute; bottom:56px; font-size:16px; color:var(--ink-2); max-width:1000px; }
+.body { flex:1; font-size:19px; line-height:1.45; }
+.two { display:grid; grid-template-columns: 1.15fr 1fr; gap:44px; align-items:start; }
+.txt p { margin:0 0 14px; }
+.ct { font-weight:600; font-size:17px; margin:0 0 6px; }
+.k { font-size:16px; color:var(--ink-2); margin:8px 0 0; }
+.so { margin-top:22px; border-left:4px solid var(--steel); padding-left:14px; font-weight:600; }
+.foot { display:flex; justify-content:space-between; font-size:13px; color:var(--ink-2); border-top:1px solid var(--rule); padding-top:10px; }
+svg { width:100%; height:auto; display:block; overflow:visible; }
+.grid { stroke: var(--grid); } .tick { fill: var(--ink-2); font-size:12px; } .val { fill: var(--ink); font-size:12px; }
+.bar { fill: var(--steel); } .bar.low { fill: var(--concrete); } .bar.est { fill: var(--steel-2); }
+.target { stroke: var(--ink); stroke-width:1.5; }
+.seg-a { fill: var(--steel); } .seg-b { fill: var(--steel-2); } .seg-c { fill: url(#hatch); }
+table { border-collapse:collapse; width:100%; font-size:15px; }
+caption { text-align:left; font-weight:600; padding-bottom:6px; font-size:15px; }
+th, td { border-bottom:1px solid var(--rule); padding:6px 8px 6px 0; text-align:left; }
+.num { text-align:right; font-variant-numeric: tabular-nums; }

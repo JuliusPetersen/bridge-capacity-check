@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bridge market check</title>
+<meta name="description" content="German motorway bridges after the 2027 budget: what three years of EU contract award data say about construction capacity, engineering capacity and order intake.">
+<meta property="og:title" content="Bridge market check: who sets the pace on German motorway bridges">
+<meta property="og:description" content="Builders get about five bids per federal bridge lot, engineering firms about three. The 2027 budget decides how many lots there are.">
+<meta property="og:url" content="https://bridge-capacity-check.bot-pulse.workers.dev/">
+<meta property="og:image" content="https://bridge-capacity-check.bot-pulse.workers.dev/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --surface: #f4f5f3;
+  --paper: #fbfbfa;
+  --ink: #1d2529;
+  --ink-2: #4f5a60;
+  --rule: #d3d8d8;
+  --grid: #e2e5e4;
+  --steel: #2a5d8f;
+  --steel-2: #8fb0cf;
+  --concrete: #a3abaf;
+  --hatch: #2a5d8f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface: #161b1e;
+    --paper: #1c2226;
+    --ink: #e9ecec;
+    --ink-2: #b2bcc0;
+    --rule: #384247;
+    --grid: #2a3237;
+    --steel: #5b93cc;
+    --steel-2: #3c6187;
+    --concrete: #6c777c;
+    --hatch: #5b93cc;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #161b1e; --paper: #1c2226; --ink: #e9ecec; --ink-2: #b2bcc0; --rule: #384247;
+  --grid: #2a3237; --steel: #5b93cc; --steel-2: #3c6187; --concrete: #6c777c; --hatch: #5b93cc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--surface); color: var(--ink);
+  font: 17px/1.6 "Public Sans", Arial, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+header.top { border-bottom: 3px solid var(--ink); padding-bottom: 28px; margin-bottom: 36px; }
+.kicker { color: var(--ink-2); font-size: 15px; margin: 0 0 18px; }
+h1 { font-size: clamp(30px, 5.2vw, 44px); line-height: 1.12; letter-spacing: -0.015em; margin: 0 0 20px; font-weight: 700; }
+h2 { font-size: 24px; line-height: 1.25; margin: 52px 0 12px; font-weight: 700; }
+h3 { font-size: 18px; margin: 28px 0 6px; font-weight: 600; }
+p { margin: 0 0 14px; }
+.lead { font-size: 19px; }
+a { color: var(--steel); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--steel); outline-offset: 2px; }
+.num, td.num, th.num { font-variant-numeric: tabular-nums; text-align: right; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 28px 0 8px; }
+.facts div { padding: 16px 14px 16px 0; }
+.facts div + div { border-left: 1px solid var(--rule); padding-left: 14px; }
+.facts b { display: block; font-size: 30px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.facts span { font-size: 14px; color: var(--ink-2); display: block; margin-top: 6px; line-height: 1.4; }
+.fund { max-width: 640px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 18px 0 6px; }
+figure { margin: 20px 0 8px; }
+figcaption, .note { font-size: 14px; color: var(--ink-2); line-height: 1.5; }
+.fig-title { font-weight: 600; font-size: 15px; margin: 0 0 4px; }
+svg { width: 100%; height: auto; display: block; overflow: visible; }
+svg text { font-family: "Public Sans", Arial, sans-serif; }
+.grid { stroke: var(--grid); stroke-width: 1; }
+.tick { fill: var(--ink-2); font-size: 12px; }
+.val { fill: var(--ink); font-size: 12px; font-variant-numeric: tabular-nums; }
+.bar { fill: var(--steel); }
+.bar.low { fill: var(--concrete); }
+.bar.est { fill: var(--steel-2); }
+.target { stroke: var(--ink); stroke-width: 1.5; }
+.seg-a { fill: var(--steel); }
+.seg-b { fill: var(--steel-2); }
+.seg-c { fill: url(#hatch); stroke: var(--steel); stroke-width: 0; }
+path:hover, rect:hover { opacity: .82; }
+.call { background: var(--paper); border-left: 4px solid var(--steel); padding: 18px 20px; margin: 24px 0; }
+.call h3 { margin-top: 0; }
+.call ul { margin: 0; padding-left: 20px; }
+.call li { margin-bottom: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; }
+caption { text-align: left; font-weight: 600; font-size: 15px; padding-bottom: 6px; }
+th, td { padding: 7px 8px 7px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+th { font-weight: 600; }
+.scen td:first-child { width: 46%; }
+details { border-top: 1px solid var(--rule); padding: 12px 0; }
+summary { cursor: pointer; font-weight: 600; }
+ol.src { font-size: 14px; padding-left: 20px; color: var(--ink-2); }
+ol.src li { margin-bottom: 6px; overflow-wrap: anywhere; }
+footer { margin-top: 56px; border-top: 1px solid var(--rule); padding-top: 16px; font-size: 14px; color: var(--ink-2); }
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .facts { grid-template-columns: 1fr; }
+  .facts div + div { border-left: 0; border-top: 1px solid var(--rule); padding-left: 0; }
+  .pair { grid-template-columns: 1fr; }
+  .wide { overflow-x: auto; }
+  .wide svg { min-width: 560px; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="var(--paper)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--hatch)" stroke-width="3"/>
+  </pattern></defs>
+</svg>
+<main>
+<header class="top">
+  <p class="kicker">Commercial due diligence work sample on public data, 29 November 2026</p>
+  <h1>Builders compete for every federal bridge lot. The 2027 budget decides how many lots there are.</h1>
+  <p class="lead">Germany wants about 400 motorway bridge structures modernised a year and finished about 170 in 2026. Industry says the builders are not the bottleneck. I tested that with every EU contract award notice for German bridge work since November 2023. Then I asked what the budget passed on 27 November 2026 means for a buyer of a bridge contractor or an engineering firm.</p>
+  <div class="facts">
+    <div><b>{{WORKS_TWO}}</b><span>of federal bridge construction lots drew two bids or fewer (median {{WORKS_MEDIAN}} bids, {{WORKS_N}} lots)</span></div>
+    <div><b>{{SERV_TWO}}</b><span>of federal engineering services lots for bridges drew two bids or fewer (median {{SERV_MEDIAN}}, {{SERV_N}} lots)</span></div>
+    <div><b>{{CHANGE_BASE}}</b><span>federal bridge money in 2027 against 2026 in my base case, {{SECURED_BASE}} of it secured by law today</span></div>
+  </div>
+</header>
+
+<section aria-labelledby="h-take">
+<h2 id="h-take">What a buyer should underwrite</h2>
+<div class="call">
+<ul>
+  <li><b>Bridge contractor.</b> Revenue follows how many lots the Autobahn GmbH puts out, not the size of the backlog of old bridges. Competition per lot is steady, so a plan that assumes rising prices from scarce capacity is not supported by the award data.</li>
+  <li><b>Engineering firm</b> (design, supervision, inspection). Fewer bidders per lot, so price and selection power are more plausible here. The same award stop hits it first, because planning comes before construction.</li>
+  <li><b>The 2027 risk</b> sits in replacement builds. They are {{MULTI_SHARE}} of federal bridge construction lots and run over several years, so they need commitment appropriations. The budget struck all of them for Autobahn GmbH investment and moved the gap to a borrowing law that is not passed yet.</li>
+  <li><b>What to watch.</b> Federal bridge construction awards on TED per quarter. The first three quarters of 2026 averaged {{Q_AVG_2026}} lots in this data. If the first half of 2027 runs near {{Q_STRESS}} a quarter, the stress case is happening.</li>
+</ul>
+</div>
+</section>
+
+<section aria-labelledby="h-cap">
+<h2 id="h-cap">Construction gets more bids than engineering</h2>
+<p>For each awarded lot the notice states how many tenders came in. I kept open procedures only, where any firm may bid. In negotiated procedures the buyer can cap the number of firms it invites, which would make engineering look thinner than it is. Federal construction lots for bridges got a median of {{WORKS_MEDIAN}} tenders, and {{WORKS_TWO}} had two or fewer. Engineering services for the same bridges, such as design, site supervision and structural checks, got a median of {{SERV_MEDIAN}}, and {{SERV_TWO}} had two or fewer. The gap is too large to be chance (z = {{Z}}).</p>
+<div class="pair">
+  <figure>
+    <p class="fig-title" id="hw-title">Construction lots, share by bids received</p>
+    {{HIST_WORKS}}
+  </figure>
+  <figure>
+    <p class="fig-title" id="hs-title">Engineering services lots, share by bids received</p>
+    {{HIST_SERV}}
+  </figure>
+</div>
+<p class="note">Federal motorway buyers (Autobahn GmbH branches and DEGES), open procedures, Nov 2023 to Nov 2026. Grey columns are lots with one or two bids. Hover a column for the count.</p>
+<p>This fits what both construction associations told the Bundestag research service in August 2026. The bottleneck is planning, approval and award, not the building sites. It also fits the number of firms. 122 establishments in Germany have bridge and tunnel building as their main business, and many road builders build bridges as well.</p>
+</section>
+
+<section aria-labelledby="h-flow">
+<h2 id="h-flow">The money arrived, the finished bridges did not</h2>
+<figure class="wide">
+  <p class="fig-title" id="out-title">Motorway bridge structures modernised per year</p>
+  {{OUTPUT_CHART}}
+  <figcaption>2021 to 2025 actual, 2026* expected (70 finished in the first half, about 100 more under construction). Federal government answers to the Bundestag, Oct 2025 and Oct 2026. The Bundesrechnungshof says almost 600 a year would be needed to finish the core network by 2032.</figcaption>
+</figure>
+<p>Measured by area the picture is better. 2024 reached 395,000 m², above the yearly target of 320,000 m², because large bridges went first. The ministry blames the drop in 2025 on the provisional budget of that year. Competition per construction lot stayed in the same range in 2024, 2025 and 2026, a median of 4 to 5 bids, while the number of awards moved. That again points to money and awards, not builders.</p>
+<figure class="wide">
+  <p class="fig-title" id="q-title">Federal bridge construction lots awarded per quarter (TED)</p>
+  {{Q_CHART}}
+  <figcaption>TED mainly holds projects whose total works value is above the EU threshold (€5.4 m since 2026, €5.5 m before), so most smaller repairs are missing. The count is a leading indicator, not the whole market. The light last column is the current quarter to {{LAST}}.</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="h-2027">
+<h2 id="h-2027">2027 depends on a law that is not passed yet</h2>
+<p>The budget committee cut Autobahn GmbH investment for 2027 by €1.98 bn and struck all €5.51 bn of its commitment appropriations. The Autobahn GmbH is meant to borrow instead, and from 2028 it gets the infrastructure part of the truck toll, about €4.5 bn a year. The bill was heard in committee on 23 November 2026. The Sondervermögen line for bridges and tunnels is in the budget law with €2.9 bn, down from €3.25 bn in 2026.</p>
+<figure class="fund wide">
+  <p class="fig-title" id="fund-title">Federal bridge money, 2026 against 2027 base case</p>
+  {{FUND_CHART}}
+  <figcaption>Base case: the law is in force from April 2027, 30% of the cut would have gone to bridges, and loans replace it in full from then on. The 30% is my assumption, close to the bridge share of motorway maintenance in 2024 (€1.45 bn of €4.28 bn).</figcaption>
+</figure>
+<table class="scen">
+  <caption>Federal bridge construction lots that can still be awarded in 2027, index 2026 = 100</caption>
+  <thead><tr><th scope="col">Borrowing law in force</th><th scope="col" class="num">Index</th></tr></thead>
+  <tbody>
+    <tr><td>April 2027 (base)</td><td class="num">{{AWARDABLE_BASE}}</td></tr>
+    <tr><td>September 2027</td><td class="num">{{AWARDABLE_LATE}}</td></tr>
+    <tr><td>Not in 2027</td><td class="num">{{AWARDABLE_NONE}}</td></tr>
+  </tbody>
+</table>
+<p class="note">The index assumes repairs that finish within the year carry on, while replacement builds wait for commitment appropriations. That is a simplification. Branches can still sign within the money they hold, and some replacement builds were committed before 2027. It shows where the risk sits, not an exact count. In the stress case bridge money falls {{CHANGE_NONE}} against 2026.</p>
+</section>
+
+<section aria-labelledby="h-who">
+<h2 id="h-who">Who wins federal bridge construction lots</h2>
+<p>{{GROUPS}} contractor groups won at least one federal bridge construction lot, and the five largest won {{TOP5}} of them. Traffic safety and monitoring lots are left out here. The Autobahn GmbH masks the award value in its notices, so these shares count lots, not euros. Subsidiaries are counted with their parent where the group is obvious from the name.</p>
+{{WINNERS}}
+<p class="note">A fragmented market with steady competition is a reason why a buy-and-build case in bridge construction needs its own synergy logic. Higher prices from scarce capacity are not visible in the data.</p>
+</section>
+
+<section aria-labelledby="h-method">
+<h2 id="h-method">How I built it and where it is weak</h2>
+<details open>
+<summary>Data and method</summary>
+<p>I pulled {{NOTICES_ALL}} contract award notices with {{LOTS_ALL}} awarded lots from the EU's TED search API: every German notice with a bridge works code (CPV 45221) and every Autobahn GmbH notice whose title names a bridge, from the start of eForms on 1 November 2023 to {{LAST}}. A script reads the number of tenders, the procedure, the winner and the value from each notice's XML. Construction works and services are split by the notice's own contract type. The budget figures come from Bundestag documents of November 2026. The workbook holds the scenario with live formulas and every table on this page.</p>
+</details>
+<details>
+<summary>What is not validated yet</summary>
+<ul>
+  <li>TED mainly covers projects above the EU threshold. Most smaller repairs and municipal work are missing.</li>
+  <li>The Autobahn GmbH masks award values, so I can count lots but cannot size them in euros.</li>
+  <li>The bridge share of the 2027 cut is my assumption. A different share moves the base case; the workbook lets you test 0% to 50%.</li>
+  <li>Number of bids measures competition, not margin. A tight market can still show five bids if firms bid high.</li>
+  <li>I have not spoken to anyone at a contractor, an engineering firm or the Autobahn GmbH. Talks with three to five of them are the next step, starting with how they read the struck commitment appropriations.</li>
+</ul>
+</details>
+<details>
+<summary>What exists already and why this is different</summary>
+<p>GranTender and Auftragsatlas publish counts of bridge tenders, bids and winners for all German buyers together. The EY-Parthenon and Bridge the Momentum study Digitale Straße Deutschland (August 2026) asks where the state should spend on roads. The Bundestag research service found in September 2026 that no statistic of planning and construction capacity for bridges exists. I found no work that splits bids by construction and engineering for federal bridges and links award flow to the 2027 budget. Full log of 19 searches in the repository.</p>
+</details>
+
+<h2>Sources</h2>
+<ol class="src">
+  <li>EU Publications Office, TED search API and eForms notices, fetched 29 Nov 2026. api.ted.europa.eu</li>
+  <li>Deutscher Bundestag, Drucksache 21/2449, answer of the federal government on motorway bridges, 29 Oct 2025.</li>
+  <li>Federal government answer to MdB Michaelsen, reported by dpa and Spiegel, 9 Oct 2026: 157 structures in 2025, 70 in the first half of 2026.</li>
+  <li>Deutscher Bundestag, hib 943/2026, 16 Nov 2026, and text archive of 27 Nov 2026 on the 2027 transport budget.</li>
+  <li>BMV press release 093/2026, 7 Oct 2026, and Bundesrat Drucksache 592/26 on the borrowing law (InfrGFinÄndG).</li>
+  <li>Wissenschaftliche Dienste des Bundestages, WD 5-3000-092/26, September 2026, on bridge condition and capacity.</li>
+  <li>HDB, Branchen-Report 2026 Brücken- und Tunnelbau, extract, 28 Apr 2026.</li>
+  <li>EY press release, 14 Aug 2026, on the study Digitale Straße Deutschland by EY-Parthenon and Bridge the Momentum.</li>
+  <li>BASt, Brückenstatistik, as of 1 Mar 2026.</li>
+</ol>
+</section>
+
+<footer>
+  <p>Built by <a href="https://www.linkedin.com/in/julius-petersen-is">Julius Petersen</a>, MSc student at Nova SBE, Lisbon, as an independent work sample for an application. Not affiliated with or endorsed by EY-Parthenon, the Autobahn GmbH or any company named. Data and code: <a href="https://github.com/JuliusPetersen/bridge-capacity-check">source on GitHub</a>, workbook <a href="bridge_market_2027.xlsx">bridge_market_2027.xlsx</a>.</p>
+</footer>
+</main>
+</body>
+</html>

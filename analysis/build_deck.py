@@ -80,7 +80,7 @@ def main():
               "<div class=txt><p><b>Not validated yet.</b> TED misses most work below the EU threshold. Bid counts measure competition, not margins. The bridge share of the cut is an assumption. "
               "No interviews with contractors, engineering firms or the Autobahn GmbH yet.</p>"
               "<p><b>Next steps.</b> Three to five calls with bid managers and Autobahn GmbH branches on how they read the struck commitments; add below-threshold awards from the national portal; rerun quarterly.</p></div></div>",
-              7, "Page: bridge-capacity-check.bot-pulse.workers.dev · Code and data: github.com/JuliusPetersen/bridge-capacity-check"),
+              7, "8,000 structures: BMV via VerkehrsRundschau (20 Jul 2026). Page: bridge-capacity-check.bot-pulse.workers.dev · Code and data: github.com/JuliusPetersen/bridge-capacity-check"),
     ]
     css = (ROOT / "analysis" / "deck.css").read_text()
     doc = (f"<!doctype html><html lang=en><head><meta charset=utf-8><style>{css}</style></head><body>"

@@ -1,5 +1,5 @@
 """Python mirror of the workbook's 'Scenario' sheet, so the page and the workbook show the same numbers.
-tests/test_workbook.py recalculates the workbook and compares."""
+tests/test_core.py recalculates the workbook and compares."""
 import json
 import pathlib
 

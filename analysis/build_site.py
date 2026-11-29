@@ -104,7 +104,7 @@ def funding_chart(s):
         x = l + 60 + i * 160
         w = 24
         base = 0
-        segs = [("seg-a", svik, "Sondervermögen, in the budget law"), ("seg-b", kap, "Kap. 1201, in the 2026 budget"),
+        segs = [("seg-a", svik, "Sondervermögen, in the budget law"), ("seg-b", kap, "Kap. 1201 bridge part, assumed 30% of the cut"),
                 ("seg-c", loans, "Autobahn GmbH loans, needs the new law")]
         top_seg = max(i for i, sg in enumerate(segs) if sg[1] > 0)
         for j, (cls, v, name) in enumerate(segs):
@@ -120,7 +120,7 @@ def funding_chart(s):
         out.append(f'<text class="val" x="{x + w / 2}" y="{y(base) - 6:.1f}" text-anchor="middle">{m(base)}</text>')
         out.append(f'<text class="tick" x="{x + w / 2}" y="{H - 10}" text-anchor="middle">{lab}</text>')
     lx = W - 200
-    for k, (cls, name) in enumerate((("seg-a", "Sondervermögen"), ("seg-b", "Kap. 1201 bridge part"),
+    for k, (cls, name) in enumerate((("seg-a", "Sondervermögen"), ("seg-b", "Kap. 1201 part (assumed)"),
                                      ("seg-c", "loans, need new law"))):
         yy = t + 10 + k * 22
         out.append(f'<rect class="{cls}" x="{lx}" y="{yy - 9}" width="10" height="10" rx="2"/>')
@@ -196,6 +196,12 @@ def main():
         "{{FUND_CHART}}": funding_chart(s),
         "{{Q_CHART}}": quarter_chart(),
         "{{WINNERS}}": winners_table(),
+        "{{SERV_ALL_TWO}}": pct(R["federal_services_all_cpv"]["two_or_less_share"]),
+        "{{VOL}}": str(R["federal_works_volume_per_year"]),
+        "{{BIG_MEDIAN}}": f"{R['works_by_size_all_buyers']['≥ €20m']['median_bids']:g}",
+        "{{BIG_N}}": str(R["works_by_size_all_buyers"]["≥ €20m"]["with_bids"]),
+        "{{AWARD_EST}}": pct(R["award_vs_estimate"]["median"]),
+        "{{AWARD_EST_N}}": str(R["award_vs_estimate"]["n"]),
         "{{Z}}": f"{R['two_or_less_test']['z']:.1f}",
         "{{LAST}}": R["scope"]["last"],
         "{{Q_AVG_2026}}": f"{s['q_avg_2026']:.0f}",

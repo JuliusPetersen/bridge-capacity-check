@@ -55,8 +55,10 @@ def test_scenario_logic():
     assert abs(base["y2026_kap"] - 594) < 1e-9
     assert abs(base["y2027_loans"] - 594 * 9 / 12) < 1e-9
     none = scenario.run(13, mys=0.5)
-    assert none["y2027_loans"] == 0 and abs(none["awardable"] - 50) < 1e-9
-    assert scenario.run(1, mys=0.5)["awardable"] == 100
+    ve_none = 100 * 2450 / (4620 + 5510 * 0.3)
+    assert none["y2027_loans"] == 0 and abs(none["awardable"] - (50 + 0.5 * ve_none)) < 1e-9
+    full = scenario.run(1, mys=0.5)
+    assert abs(full["ve_index"] - 100 * (2450 + 1653) / (4620 + 1653)) < 1e-9
 
 
 def test_workbook_matches_python():

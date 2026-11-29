@@ -72,7 +72,9 @@ WORK_TYPES = [
     # safety first: "Verkehrssicherung Ersatzneubau BW 57" is a traffic safety lot, not the bridge works.
     # "BMP" in titles means Brückenmodernisierungsprogramm, not monitoring.
     ("traffic safety, monitoring, checks", r"verkehrssich|monitoring|notunterst|prüf|messung|schadstoff|sigeko"),
-    ("replacement or new build", r"ersatzneubau|\benb\b|neubau|ersatzbau|erneuerung|ern\.|rückbau|abbruch"),
+    ("replacement or new build", r"ersatzneubau|\benb\b|neubau|ersatzbau|rückbau|abbruch|"
+                                 r"(erneuerung|ern\.)[^,;]{0,40}(bw|brücke|bauwerk|überbau|überführung)|"
+                                 r"(bw|brücke|bauwerk|überbau)[^,;]{0,40}(erneuerung|ern\.)"),
     ("repair and strengthening", r"instandsetz|sanier|erhaltung|ertüchtig|verstärk|\bbri\b|grundinstand|fahrbahnplatte|"
                                  r"kappen|überbau|lager|übergangskonstr|ükon?|korrosionsschutz|beschichtung"),
 ]
@@ -80,6 +82,9 @@ WORK_TYPES = [
 
 def work_type(title):
     t = (title or "").lower()
+    if re.search(r"fahrbahn(?!platte)|fahrbahndecke|deckenerneuerung|schutzeinrichtung|verkehrstechnik|tunnel", t) \
+            and not re.search(r"brücke|\bbw\b|bauwerk|überbau|talbr", t):
+        return "other works"
     for name, pat in WORK_TYPES:
         if re.search(pat, t):
             return name
@@ -147,9 +152,10 @@ def load():
             value = None
         # open procedures only: in restricted and negotiated procedures the buyer may cap the number of invited firms
         competitive = r["procedure"] == "open"
+        cpv = (r.get("lot_cpv") or r.get("main_cpv") or "")
         out.append({**r, "bids": bids, "value": value, "lowest": f(r["lowest"]), "highest": f(r["highest"]),
                     "estimate": f(r["estimate"]), "btype": buyer_type(r["buyer"]),
-                    "q": quarter(r["pub_date"]), "competitive": competitive,
+                    "q": quarter(r["pub_date"]), "competitive": competitive, "cpv": cpv,
                     "wtype": work_type((r["lot_title"] or "") + " " + (r["title"] or "")), "year": r["pub_date"][:4], "size": size_class(value)})
     return out
 
@@ -166,13 +172,14 @@ def main():
                             for bt in sorted({l["btype"] for l in lots})}
     res["by_nature"] = {n: summarise([l for l in lots if l["nature"] == n]) for n in ("works", "services")}
     allfed = [l for l in lots if l["btype"].startswith("federal motorways")]
-    res["federal_services_by_year"] = {y: summarise([l for l in allfed if l["nature"] == "services" and l["year"] == y])
-                                       for y in sorted({l["year"] for l in allfed})}
-    res["federal_services"] = summarise([l for l in allfed if l["nature"] == "services"])
+    eng = [l for l in allfed if l["nature"] == "services" and l["cpv"].startswith("71")]
+    res["federal_services_by_year"] = {y: summarise([l for l in eng if l["year"] == y]) for y in sorted({l["year"] for l in allfed})}
+    res["federal_services"] = summarise(eng)
+    res["federal_services_all_cpv"] = summarise([l for l in allfed if l["nature"] == "services"])
     fed = [l for l in allfed if l["nature"] == "works"]
     res["federal_works"] = summarise(fed)
     wb_ = [l["bids"] for l in fed if l["bids"] is not None and l["competitive"]]
-    sb_ = [l["bids"] for l in allfed if l["nature"] == "services" and l["bids"] is not None and l["competitive"]]
+    sb_ = [l["bids"] for l in eng if l["bids"] is not None and l["competitive"]]
     x1, n1, x2, n2 = sum(b <= 2 for b in wb_), len(wb_), sum(b <= 2 for b in sb_), len(sb_)
     pp = (x1 + x2) / (n1 + n2)
     z = (x2 / n2 - x1 / n1) / math.sqrt(pp * (1 - pp) * (1 / n1 + 1 / n2))
@@ -190,6 +197,8 @@ def main():
     res["all_by_year"] = {y: summarise([l for l in lots if l["year"] == y]) for y in sorted({l["year"] for l in lots})}
     res["federal_by_size"] = {s: summarise([l for l in fed if l["size"] == s]) for s in SIZE_ORDER}
     res["all_by_size"] = {s: summarise([l for l in lots if l["size"] == s]) for s in SIZE_ORDER}
+    res["works_by_size_all_buyers"] = {s: summarise([l for l in lots if l["size"] == s and l["nature"] == "works"]) for s in SIZE_ORDER}
+    res["federal_works_volume_per_year"] = round(sum(1 for l in fed if l["year"] in ("2024", "2025")) / 2)
     res["federal_by_procedure"] = {p: summarise([l for l in fed if l["procedure"] == p])
                                    for p in sorted({l["procedure"] for l in fed})}
 
@@ -197,7 +206,8 @@ def main():
     spreads = [l["highest"] / l["lowest"] for l in lots if l["lowest"] and l["highest"] and l["lowest"] > 0
                and (l["bids"] or 0) >= 2]
     res["spread"] = {"n": len(spreads), "median_high_over_low": round(st.median(spreads), 3) if spreads else None}
-    ratio = [l["value"] / l["estimate"] for l in lots if l["value"] and l["estimate"] and l["estimate"] > 0]
+    ratio = [l["value"] / l["estimate"] for l in lots if l["value"] and l["estimate"] and l["estimate"] > 0
+             and l["nature"] == "works" and 0.2 < l["value"] / l["estimate"] < 5]
     res["award_vs_estimate"] = {"n": len(ratio), "median": round(st.median(ratio), 3) if ratio else None,
                                 "share_above_estimate": round(sum(1 for x in ratio if x > 1) / len(ratio), 3) if ratio else None}
 
@@ -241,13 +251,14 @@ def main():
         w.writerows(fed_rows)
     with open(ROOT / "data" / "lots_scored.csv", "w", newline="") as fh:
         cols = ["pub", "pub_date", "buyer", "btype", "nature", "procedure", "competitive", "wtype", "bids", "value",
-                "winners", "title", "lot_title", "seg"]
+                "winners", "title", "lot_title", "seg", "cpv"]
         w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
         w.writeheader()
         for l in lots:
             seg = ""
             if l["btype"].startswith("federal motorways") and l["competitive"]:
-                seg = "federal " + ("works" if l["nature"] == "works" else "services" if l["nature"] == "services" else "other")
+                seg = ("federal works" if l["nature"] == "works" else
+                       "federal services" if l["nature"] == "services" and l["cpv"].startswith("71") else "federal other")
             w.writerow({**l, "seg": seg, "bids": "" if l["bids"] is None else l["bids"]})
     (ROOT / "data" / "results.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     print(json.dumps({k: res[k] for k in ("scope", "federal_by_year", "federal_by_size", "spread",

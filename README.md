@@ -6,10 +6,10 @@ Live page: https://bridge-capacity-check.bot-pulse.workers.dev · Deck: `deck/br
 
 ## What it finds
 - Germany wants about 400 motorway bridge structures modernised a year and finished about 170 in 2026.
-- In open procedures of the Autobahn GmbH and DEGES, 13% of bridge construction lots drew two bids or fewer (median 5 bids, 292 lots). For engineering services on the same bridges it was 31% (median 4, 234 lots). The difference is far from chance (two-proportion z = 5.0). Builders are not the bottleneck; design, supervision and checks are the thinner market.
+- In open procedures of the Autobahn GmbH and DEGES, 13% of bridge construction lots drew two bids or fewer (median 5 bids, 292 lots). For engineering services on the same bridges (CPV 71) it was 32% (median 3, 200 lots). The difference is far from chance (two-proportion z = 5.0). At today's volume of about 95 federal construction lots a year, builders are not the thin market; design, supervision and checks are. Lots of €20 m and more draw fewer bids (median 3 across all buyers), and bid counts say nothing about capacity at 400 structures a year.
 - Competition per construction lot stayed in the same range in 2024, 2025 and 2026 while the number of awards moved.
-- The 2027 budget cut Autobahn GmbH investment by €1.98 bn and struck all €5.51 bn of its commitment appropriations. Loans under a law that is not passed yet are meant to replace them. In my base case bridge money falls 13% against 2026, and replacement builds (55% of federal bridge construction lots) wait for the law.
-- 148 contractor groups won federal bridge construction lots; the top five won 24%.
+- The 2027 budget cut Autobahn GmbH investment by €1.98 bn and struck all €5.51 bn of its commitment appropriations. Loans under a law that is not passed yet are meant to replace them. The Sondervermögen bridge title may commit €2.45 bn for later years in the 2027 draft, after €4.62 bn in 2026. In my base case bridge money falls 13% against 2026, and new replacement builds (52% of federal bridge construction lots) may wait for the law.
+- Up to 148 contractor groups won federal bridge construction lots (joint ventures counted on their own); the top five won 24%.
 
 The full argument, charts and limits are on the page.
 

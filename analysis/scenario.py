@@ -4,7 +4,8 @@ import json
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-BASE = dict(svik_2026=3250, svik_2027=2900, cut_1201=1980, bridge_share=0.3, law_month=4, loan_share=1.0)
+BASE = dict(svik_2026=3250, svik_2027=2900, cut_1201=1980, ve_struck=5510, svik_ve_2026=4620, svik_ve_2027=2450,
+            bridge_share=0.3, law_month=4, loan_share=1.0)
 
 
 def multi_year_share():
@@ -22,10 +23,13 @@ def run(law_month=4, bridge_share=0.3, loan_share=1.0, mys=None):
     loans = kap * p["loan_share"] * months
     y26 = p["svik_2026"] + kap
     y27 = p["svik_2027"] + loans
-    ve = 100 * p["loan_share"] * months
+    # new multi-year commitments for bridges: Sondervermögen VE plus the bridge part of Kap. 1201 VE
+    ve26 = p["svik_ve_2026"] + p["ve_struck"] * p["bridge_share"]
+    ve27 = p["svik_ve_2027"] + p["ve_struck"] * p["bridge_share"] * p["loan_share"] * months
+    ve = 100 * ve27 / ve26
     return dict(y2026_svik=p["svik_2026"], y2026_kap=kap, y2027_svik=p["svik_2027"], y2027_loans=loans,
                 total_2026=y26, total_2027=y27, change=y27 / y26 - 1, secured=p["svik_2027"] / y27,
-                ve_index=ve, multi_year_share=mys, awardable=100 * (1 - mys) + ve * mys)
+                ve_index=ve, ve_2026=ve26, ve_2027=ve27, multi_year_share=mys, awardable=100 * (1 - mys) + ve * mys)
 
 
 def scenario():

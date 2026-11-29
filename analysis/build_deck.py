@@ -33,7 +33,7 @@ def main():
         f"<td class=num>{(R['federal_services_by_year'][y]['median_bids'] or 0):g}</td>"
         f"<td class=num>{B.pct(R['federal_services_by_year'][y]['two_or_less_share'] or 0)}</td></tr>" for y in yrs)
     slides = [
-        slide("German motorway bridges after the 2027 budget: builders are not the bottleneck, award flow is",
+        slide("German motorway bridges after the 2027 budget: at today's volume engineering, not construction, is the thin market",
               f"<p class=sub>Outside-in commercial due diligence on public data for a buyer of a bridge contractor or engineering firm</p>"
               f"<p class=sub2>{R['scope']['lots_awarded']:,} awarded lots in {R['scope']['notices']:,} EU contract award notices (TED, Nov 2023 to Nov 2026), "
               "federal budget documents of November 2026, an Excel scenario model</p>"
@@ -48,9 +48,9 @@ def main():
         slide(f"Engineering lots draw two bids or fewer more than twice as often as construction lots ({B.pct(fs['two_or_less_share'])} against {B.pct(fw['two_or_less_share'])})",
               f'<div class="two"><div><p class=ct>Federal bridge construction lots ({fw["with_bids"]})</p>{B.bid_hist(wb, "a")}'
               f'<p class=k>{B.pct(fw["single_bid_share"])} single bid, {B.pct(fw["two_or_less_share"])} two or fewer</p></div>'
-              f'<div><p class=ct>Federal bridge engineering services lots ({fs["with_bids"]})</p>{B.bid_hist(sb, "b")}'
+              f'<div><p class=ct>Federal bridge engineering services lots, CPV 71 ({fs["with_bids"]})</p>{B.bid_hist(sb, "b")}'
               f'<p class=k>{B.pct(fs["single_bid_share"])} single bid, {B.pct(fs["two_or_less_share"])} two or fewer</p></div></div>'
-              "<p class=so>So what: capacity on building sites does not limit the programme. Design, supervision and checks are the thinner market.</p>",
+              f"<p class=so>So what: at today's volume of about {R['federal_works_volume_per_year']} federal construction lots a year, building sites do not limit the programme. Design, supervision and checks are the thinner market. Lots of €20 m and more draw fewer bids (median {R['works_by_size_all_buyers']['≥ €20m']['median_bids']:g}, all buyers).</p>",
               3, "TED eForms award notices, buyers Autobahn GmbH and DEGES, open procedures only (in negotiated ones the buyer may cap invitations). Grey = one or two bids. Two-proportion test z = " + f"{R['two_or_less_test']['z']:.1f}" + "."),
         slide("Competition did not thin out while the number of awards changed",
               f'<div class="two"><div><p class=ct>Federal bridge construction lots awarded per quarter</p>{B.quarter_chart()}</div>'
@@ -61,16 +61,16 @@ def main():
               4, "TED eForms award notices, own analysis (analysis/analyze.py)."),
         slide("The 2027 budget moves part of the bridge money onto a borrowing law that is not passed yet",
               f'<div class="two"><div>{B.funding_chart(s)}</div><div class=txt>'
-              "<p>Kap. 1201 Autobahn GmbH investment cut by €1.98 bn, all €5.51 bn of commitment appropriations struck. Loans are meant to replace them (Drs. 21/8868, hearing 23 Nov 2026).</p>"
+              "<p>Kap. 1201 Autobahn GmbH investment cut by €1.98 bn, all €5.51 bn of its commitment appropriations struck. Loans are meant to replace them (Drs. 21/8868, hearing 23 Nov 2026). The Sondervermögen bridge title may commit €2.45 bn for later years (draft), after €4.62 bn in 2026.</p>"
               f"<p>Base case, law from April 2027: bridge money {B.pct(s['change'])} against 2026, {B.pct(s['secured'])} secured today.</p>"
-              f"<p>Replacement builds are {B.pct(s['multi_year_share'])} of federal works lots and need multi-year commitments. Lots that can still be awarded, index 2026 = 100: "
+              f"<p>Replacement builds are {B.pct(s['multi_year_share'])} of federal bridge works lots and need multi-year commitments, so they may wait. Lots that can still be awarded, index 2026 = 100: "
               f"{s['awardable']:.0f} (law in April), {s['awardable_late']:.0f} (September), {s['awardable_none']:.0f} (not in 2027).</p>"
-              "<p class=k>Assumptions: 30% of the cut is bridges, loans replace it fully once the law is in force. Test them in the workbook.</p></div></div>",
+              "<p class=k>Assumptions: 30% of the cut and of the struck commitments is bridges, loans replace them fully once the law is in force. Test them in the workbook.</p></div></div>",
               5, "hib 943/2026; Bundestag 27 Nov 2026; BMV 7 Oct 2026; own scenario (model/bridge_market_2027.xlsx)."),
-        slide(f"The market is fragmented: {R['federal_winner_count']} groups won federal lots, the top five {B.pct(R['federal_top5_count_share'])}",
+        slide(f"The market is fragmented: up to {R['federal_winner_count']} groups won federal lots, the top five {B.pct(R['federal_top5_count_share'])}",
               f'<div class="two"><div>{B.winners_table()}</div><div class=txt>'
               "<p>The Autobahn GmbH masks award values (−1), so shares count lots.</p>"
-              "<p>Traffic safety and monitoring lots are left out of the ranking.</p>"
+              "<p>Traffic safety and monitoring lots are left out of the ranking. Joint ventures count as their own group.</p>"
               "<p>A buy-and-build case cannot rely on scarce capacity raising prices. It needs its own logic, for example regional density, a bridge specialism or planning-and-build bids.</p></div></div>",
               6, "TED eForms award notices; subsidiaries grouped by name (STRABAG incl. Züblin)."),
         slide("What a buyer should underwrite, and the indicator to watch from January 2027",

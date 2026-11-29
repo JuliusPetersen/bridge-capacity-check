@@ -177,75 +177,75 @@
   "services restricted": 0
  },
  "federal_works_by_type": {
-  "replacement or new build": {
-   "lots": 163,
-   "with_bids": 145,
+  "traffic safety, monitoring, checks": {
+   "lots": 32,
+   "with_bids": 32,
    "median_bids": 5.0,
-   "mean_bids": 5.2,
-   "single_bid_share": 0.028,
-   "two_or_less_share": 0.11,
-   "with_value": 26,
-   "value_sum_m": 193.6,
-   "median_value_m": 3.29
+   "mean_bids": 5.0,
+   "single_bid_share": 0.062,
+   "two_or_less_share": 0.094,
+   "with_value": 2,
+   "value_sum_m": 2.0,
+   "median_value_m": 1.01
+  },
+  "replacement or new build": {
+   "lots": 154,
+   "with_bids": 136,
+   "median_bids": 5.0,
+   "mean_bids": 5.18,
+   "single_bid_share": 0.029,
+   "two_or_less_share": 0.118,
+   "with_value": 24,
+   "value_sum_m": 191.6,
+   "median_value_m": 3.74
   },
   "repair and strengthening": {
-   "lots": 41,
-   "with_bids": 39,
+   "lots": 38,
+   "with_bids": 36,
    "median_bids": 5.0,
-   "mean_bids": 4.69,
-   "single_bid_share": 0.103,
-   "two_or_less_share": 0.128,
+   "mean_bids": 4.72,
+   "single_bid_share": 0.083,
+   "two_or_less_share": 0.111,
    "with_value": 4,
    "value_sum_m": 29.8,
    "median_value_m": 5.79
   },
-  "monitoring, safety, other": {
-   "lots": 27,
-   "with_bids": 27,
-   "median_bids": 5.0,
-   "mean_bids": 5.04,
-   "single_bid_share": 0.037,
-   "two_or_less_share": 0.074,
-   "with_value": 2,
-   "value_sum_m": 100.5,
-   "median_value_m": 50.25
-  },
   "other works": {
-   "lots": 83,
-   "with_bids": 81,
+   "lots": 90,
+   "with_bids": 88,
    "median_bids": 4.0,
-   "mean_bids": 4.23,
-   "single_bid_share": 0.086,
-   "two_or_less_share": 0.198,
-   "with_value": 14,
-   "value_sum_m": 364.8,
+   "mean_bids": 4.33,
+   "single_bid_share": 0.08,
+   "two_or_less_share": 0.182,
+   "with_value": 16,
+   "value_sum_m": 465.3,
    "median_value_m": 26.06
   }
  },
  "federal_works_type_by_year": {
   "2023": {
+   "traffic safety, monitoring, checks": 1,
    "replacement or new build": 1,
    "repair and strengthening": 1,
-   "monitoring, safety, other": 1,
    "other works": 4
   },
   "2024": {
-   "replacement or new build": 58,
-   "repair and strengthening": 9,
-   "monitoring, safety, other": 9,
-   "other works": 24
+   "traffic safety, monitoring, checks": 12,
+   "replacement or new build": 53,
+   "repair and strengthening": 8,
+   "other works": 27
   },
   "2025": {
-   "replacement or new build": 42,
-   "repair and strengthening": 14,
-   "monitoring, safety, other": 10,
-   "other works": 24
+   "traffic safety, monitoring, checks": 9,
+   "replacement or new build": 41,
+   "repair and strengthening": 13,
+   "other works": 27
   },
   "2026": {
-   "replacement or new build": 62,
-   "repair and strengthening": 17,
-   "monitoring, safety, other": 7,
-   "other works": 31
+   "traffic safety, monitoring, checks": 10,
+   "replacement or new build": 59,
+   "repair and strengthening": 16,
+   "other works": 32
   }
  },
  "federal_by_year": {
@@ -657,117 +657,117 @@
  "federal_winners_top": [
   {
    "group": "STRABAG group",
-   "lots": 23.5,
+   "lots": 24.0,
    "value_m": 190.6,
-   "value_share": 0.324,
-   "count_share": 0.0819
-  },
-  {
-   "group": "Max Bögl",
-   "lots": 12.2,
-   "value_m": 25.3,
-   "value_share": 0.0431,
-   "count_share": 0.0425
+   "value_share": 0.2776,
+   "count_share": 0.0851
   },
   {
    "group": "Bickhardt Bau",
-   "lots": 10.8,
+   "lots": 11.8,
    "value_m": 89.0,
-   "value_share": 0.1512,
-   "count_share": 0.0377
+   "value_share": 0.1295,
+   "count_share": 0.042
   },
   {
    "group": "Eiffage",
-   "lots": 10.5,
+   "lots": 11.5,
    "value_m": 0.0,
    "value_share": 0.0,
-   "count_share": 0.0366
+   "count_share": 0.0408
+  },
+  {
+   "group": "Max Bögl",
+   "lots": 11.2,
+   "value_m": 25.3,
+   "value_share": 0.0369,
+   "count_share": 0.0397
   },
   {
    "group": "Leonhard Weiss",
-   "lots": 9.5,
-   "value_m": 4.8,
-   "value_share": 0.0081,
-   "count_share": 0.0331
+   "lots": 10.0,
+   "value_m": 54.7,
+   "value_share": 0.0797,
+   "count_share": 0.0355
   },
   {
    "group": "Amand Bau NRW",
    "lots": 7.5,
    "value_m": 0.0,
    "value_share": 0.0,
-   "count_share": 0.0261
+   "count_share": 0.0266
   },
   {
    "group": "Johann Bunte",
    "lots": 7.0,
    "value_m": 50.0,
-   "value_share": 0.085,
-   "count_share": 0.0244
+   "value_share": 0.0728,
+   "count_share": 0.0248
   },
   {
    "group": "Josef Rädlinger Ingenieurbau",
    "lots": 7.0,
    "value_m": 0.0,
    "value_share": 0.0,
-   "count_share": 0.0244
+   "count_share": 0.0248
+  },
+  {
+   "group": "Implenia",
+   "lots": 6.3,
+   "value_m": 0.6,
+   "value_share": 0.0009,
+   "count_share": 0.0225
   },
   {
    "group": "VINCI/Eurovia",
    "lots": 6.0,
    "value_m": 0.0,
    "value_share": 0.0,
-   "count_share": 0.0209
+   "count_share": 0.0213
   },
   {
    "group": "Echterhoff",
    "lots": 5.8,
    "value_m": 0.0,
    "value_share": 0.0,
-   "count_share": 0.0203
+   "count_share": 0.0207
   },
   {
    "group": "Matthäi",
    "lots": 5.5,
    "value_m": 22.4,
-   "value_share": 0.0381,
-   "count_share": 0.0192
-  },
-  {
-   "group": "AVS Verkehrssicherung",
-   "lots": 5.0,
-   "value_m": 1.3,
-   "value_share": 0.0023,
-   "count_share": 0.0174
+   "value_share": 0.0326,
+   "count_share": 0.0195
   },
   {
    "group": "Dallmann",
    "lots": 4.5,
    "value_m": 69.2,
-   "value_share": 0.1177,
-   "count_share": 0.0157
-  },
-  {
-   "group": "Implenia",
-   "lots": 4.3,
-   "value_m": 0.0,
-   "value_share": 0.0,
-   "count_share": 0.0151
+   "value_share": 0.1008,
+   "count_share": 0.016
   },
   {
    "group": "OST BAU; Osterburger Straßen-, Tief- und Hochbau",
    "lots": 4.0,
    "value_m": 12.7,
-   "value_share": 0.0216,
-   "count_share": 0.0139
+   "value_share": 0.0185,
+   "count_share": 0.0142
+  },
+  {
+   "group": "SWARCO TRAFFIC SYSTEMS",
+   "lots": 4.0,
+   "value_m": 2.9,
+   "value_share": 0.0042,
+   "count_share": 0.0142
   }
  ],
- "federal_winner_count": 152,
- "federal_hhi_value": 1580,
- "federal_top5_value_share": 0.721,
- "federal_top5_count_share": 0.232,
- "federal_hhi_count": 199,
+ "federal_winner_count": 148,
+ "federal_hhi_value": 1275,
+ "federal_top5_value_share": 0.66,
+ "federal_top5_count_share": 0.243,
+ "federal_hhi_count": 212,
  "federal_works_winner_published": 0.994,
- "federal_value_total_m": 588.2,
+ "federal_value_total_m": 686.7,
  "federal_big_winners": [
   {
    "group": "STRABAG group",

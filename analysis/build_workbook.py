@@ -63,7 +63,7 @@ inputs = [
      "TED award notices, federal motorway buyers, works lots (see 'Award evidence')"),
 ]
 wt = res["federal_works_by_type"]
-tot = sum(v["lots"] for v in wt.values())
+tot = sum(v["lots"] for k, v in wt.items() if k != "traffic safety, monitoring, checks")
 mys = round(wt["replacement or new build"]["lots"] / tot, 3) if tot else 0.5
 for name, label, value, unit, typ, src in inputs:
     if name == "multi_year_share":

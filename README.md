@@ -8,8 +8,8 @@ Live page: https://bridge-capacity-check.bot-pulse.workers.dev · Deck: `deck/br
 - Germany wants about 400 motorway bridge structures modernised a year and finished about 170 in 2026.
 - In open procedures of the Autobahn GmbH and DEGES, 13% of bridge construction lots drew two bids or fewer (median 5 bids, 292 lots). For engineering services on the same bridges it was 31% (median 4, 234 lots). The difference is far from chance (two-proportion z = 5.0). Builders are not the bottleneck; design, supervision and checks are the thinner market.
 - Competition per construction lot stayed in the same range in 2024, 2025 and 2026 while the number of awards moved.
-- The 2027 budget cut Autobahn GmbH investment by €1.98 bn and struck all €5.51 bn of its commitment appropriations. Loans under a law that is not passed yet are meant to replace them. In my base case bridge money falls 13% against 2026, and replacement builds (52% of federal bridge construction lots) wait for the law.
-- 152 contractor groups won federal bridge construction lots; the top five won 23%.
+- The 2027 budget cut Autobahn GmbH investment by €1.98 bn and struck all €5.51 bn of its commitment appropriations. Loans under a law that is not passed yet are meant to replace them. In my base case bridge money falls 13% against 2026, and replacement builds (55% of federal bridge construction lots) wait for the law.
+- 148 contractor groups won federal bridge construction lots; the top five won 24%.
 
 The full argument, charts and limits are on the page.
 
@@ -40,7 +40,7 @@ python3 tests/test_core.py
 - No interviews with contractors, engineering firms or the Autobahn GmbH yet.
 
 ## What exists already
-GranTender, Auftragsatlas and Sell to State publish counts of bids and winners for German bridge or civil works across all buyers. I found no work that compares construction and engineering lots for federal bridges in open procedures and links the award flow to the 2027 budget (19 searches, log in the application folder).
+GranTender, Auftragsatlas and Sell to State publish counts of bids and winners for German bridge or civil works across all buyers. I found no work that compares construction and engineering lots for federal bridges in open procedures and links the award flow to the 2027 budget (19 searches, log in research/novelty_log.md).
 
 ## Sources
 TED (EU Publications Office); Bundestag Drucksache 21/2449 and 21/8868, hib 943/2026, text archive 27 Nov 2026; Bundesrat Drucksache 592/26; BMV press release 093/2026; Wissenschaftliche Dienste WD 5-3000-092/26; HDB Branchen-Report 2026 Brücken- und Tunnelbau; BASt Brückenstatistik 03/2026; EY press release of 14 Aug 2026 on Digitale Straße Deutschland. Dates and exact claims are on the page.

@@ -37,7 +37,9 @@ def test_masked_value_is_not_a_value():
 def test_work_type():
     assert analyze.work_type("A 95 BW 62 Ersatzneubau Brücke") == "replacement or new build"
     assert analyze.work_type("A 255, Instandsetzung BW 779 & 780") == "repair and strengthening"
-    assert analyze.work_type("Verkehrssicherung BW 10a") == "monitoring, safety, other"
+    assert analyze.work_type("Verkehrssicherung BW 10a") == "traffic safety, monitoring, checks"
+    assert analyze.work_type("A10 Ersatzneubau BW57 Verkehrssicherung") == "traffic safety, monitoring, checks"
+    assert analyze.work_type("Ersatzneubau BW Ki11 - BMP") == "replacement or new build"
     assert analyze.work_type("Bauleistung Brückenbau Bw 42") == "other works"
 
 

@@ -1,69 +1,65 @@
 group,lots,value_m,value_share,count_share
-STRABAG group,23.5,190.6,0.324,0.0819
-Max Bögl,12.2,25.3,0.0431,0.0425
-Bickhardt Bau,10.8,89.0,0.1512,0.0377
-Eiffage,10.5,0.0,0.0,0.0366
-Leonhard Weiss,9.5,4.8,0.0081,0.0331
-Amand Bau NRW,7.5,0.0,0.0,0.0261
-Johann Bunte,7.0,50.0,0.085,0.0244
-Josef Rädlinger Ingenieurbau,7.0,0.0,0.0,0.0244
-VINCI/Eurovia,6.0,0.0,0.0,0.0209
-Echterhoff,5.8,0.0,0.0,0.0203
-Matthäi,5.5,22.4,0.0381,0.0192
-AVS Verkehrssicherung,5.0,1.3,0.0023,0.0174
-Dallmann,4.5,69.2,0.1177,0.0157
-Implenia,4.3,0.0,0.0,0.0151
-"OST BAU; Osterburger Straßen-, Tief- und Hochbau",4.0,12.7,0.0216,0.0139
-SWARCO TRAFFIC SYSTEMS,4.0,2.9,0.005,0.0139
-Heinz Schnorpfeil Bau,4.0,0.0,0.0,0.0139
-Fritz Spieker,3.5,0.0,0.0,0.0122
-PORR,3.5,0.0,0.0,0.0122
-Heitkamp,3.5,0.0,0.0,0.0122
-ADING Bau,3.0,4.9,0.0084,0.0105
-VTUS,3.0,3.9,0.0066,0.0105
-Becker,3.0,0.0,0.0,0.0105
-Raab Baugesellschaft mbH & Co,3.0,0.0,0.0,0.0105
-aventas.bau,3.0,0.0,0.0,0.0105
-Wolf Montage,3.0,0.0,0.0,0.0105
-OTTO WULFF Bauunternehmung,3.0,0.0,0.0,0.0105
-Peter Gross Infrastruktur,2.5,0.0,0.0,0.0087
-AWK,2.5,0.0,0.0,0.0087
-Berger Bau,2.5,0.0,0.0,0.0087
-Gerhard Tummes,2.2,0.0,0.0,0.0078
-SPIE Building Technology Automation & Traffic,2.0,9.7,0.0165,0.007
-Bau- und Haustechnik Bad Düben,2.0,3.3,0.0056,0.007
-F. Winkler,2.0,0.0,0.0,0.007
-Richard Schulz Verkehrssicherung,2.0,0.0,0.0,0.007
-Wallstop,2.0,0.0,0.0,0.007
-Oevermann Verkehrswegebau,2.0,0.0,0.0,0.007
-Rebloc Deutschland,2.0,0.0,0.0,0.007
-Josef Meier,2.0,0.0,0.0,0.007
-IVT Bochum Niederlassung OWL,2.0,0.0,0.0,0.007
-Fahrner Bauunternehmung,2.0,0.0,0.0,0.007
-not published,2.0,0.0,0.0,0.007
-Wayss & Freytag Ingenieurbau,2.0,0.0,0.0,0.007
-Arlt Bauunternehmen,1.8,10.7,0.0182,0.0064
-Dr. Fink-Stauf,1.7,25.3,0.0431,0.0058
-GP Verkehrswegebau,1.5,4.9,0.0083,0.0052
-SCHACHTBAU NORDHAUSEN,1.5,0.0,0.0,0.0052
-GP Spezialtiefbau,1.3,13.7,0.0233,0.0046
-BG AMAND Bau Sachsen / Kemna Bau Ost,1.0,25.0,0.0426,0.0035
-August Reiners Bauunternehmung,1.0,6.8,0.0115,0.0035
-Maurer SPS,1.0,2.6,0.0045,0.0035
-BiGe KEMNA BAU Ost,1.0,1.6,0.0026,0.0035
-FASA,1.0,1.1,0.0019,0.0035
-BIB Beton- und Ingenieurbau Böhlen,1.0,0.9,0.0015,0.0035
-"Gesellschaft für Straßenverkehrssicherung mbH & Co., II. Baustellen - Service",1.0,0.7,0.0012,0.0035
+STRABAG group,24.0,190.6,0.2776,0.0851
+Bickhardt Bau,11.8,89.0,0.1295,0.042
+Eiffage,11.5,0.0,0.0,0.0408
+Max Bögl,11.2,25.3,0.0369,0.0397
+Leonhard Weiss,10.0,54.7,0.0797,0.0355
+Amand Bau NRW,7.5,0.0,0.0,0.0266
+Johann Bunte,7.0,50.0,0.0728,0.0248
+Josef Rädlinger Ingenieurbau,7.0,0.0,0.0,0.0248
+Implenia,6.3,0.6,0.0009,0.0225
+VINCI/Eurovia,6.0,0.0,0.0,0.0213
+Echterhoff,5.8,0.0,0.0,0.0207
+Matthäi,5.5,22.4,0.0326,0.0195
+Dallmann,4.5,69.2,0.1008,0.016
+"OST BAU; Osterburger Straßen-, Tief- und Hochbau",4.0,12.7,0.0185,0.0142
+SWARCO TRAFFIC SYSTEMS,4.0,2.9,0.0042,0.0142
+Becker,4.0,0.0,0.0,0.0142
+Heinz Schnorpfeil Bau,4.0,0.0,0.0,0.0142
+Fritz Spieker,3.5,0.0,0.0,0.0124
+PORR,3.5,0.0,0.0,0.0124
+Heitkamp,3.5,0.0,0.0,0.0124
+ADING Bau,3.0,4.9,0.0072,0.0106
+VTUS,3.0,3.9,0.0057,0.0106
+Raab Baugesellschaft mbH & Co,3.0,0.0,0.0,0.0106
+aventas.bau,3.0,0.0,0.0,0.0106
+OTTO WULFF Bauunternehmung,3.0,0.0,0.0,0.0106
+Arlt Bauunternehmen,2.8,10.7,0.0156,0.01
+Peter Gross Infrastruktur,2.5,0.0,0.0,0.0089
+AWK,2.5,0.0,0.0,0.0089
+Berger Bau,2.5,0.0,0.0,0.0089
+Gerhard Tummes,2.2,0.0,0.0,0.008
+SPIE Building Technology Automation & Traffic,2.0,9.7,0.0141,0.0071
+Bau- und Haustechnik Bad Düben,2.0,3.3,0.0048,0.0071
+F. Winkler,2.0,0.0,0.0,0.0071
+Oevermann Verkehrswegebau,2.0,0.0,0.0,0.0071
+Rebloc Deutschland,2.0,0.0,0.0,0.0071
+Josef Meier,2.0,0.0,0.0,0.0071
+IVT Bochum Niederlassung OWL,2.0,0.0,0.0,0.0071
+Fahrner Bauunternehmung,2.0,0.0,0.0,0.0071
+Wolf Montage,2.0,0.0,0.0,0.0071
+not published,2.0,0.0,0.0,0.0071
+Wayss & Freytag Ingenieurbau,2.0,0.0,0.0,0.0071
+Dr. Fink-Stauf,1.7,25.3,0.0369,0.0059
+GP Verkehrswegebau,1.5,4.9,0.0071,0.0053
+"Mayerhofer Hoch-, Tief- und Ingenieurbau",1.5,0.0,0.0,0.0053
+GP Spezialtiefbau,1.3,13.7,0.02,0.0047
+ZSB Zwickauer Sonderstahlbau,1.2,49.9,0.0727,0.0043
+BG AMAND Bau Sachsen / Kemna Bau Ost,1.0,25.0,0.0365,0.0035
+August Reiners Bauunternehmung,1.0,6.8,0.0099,0.0035
+Maurer SPS,1.0,2.6,0.0038,0.0035
+BiGe KEMNA BAU Ost,1.0,1.6,0.0023,0.0035
+FASA,1.0,1.1,0.0016,0.0035
+BIB Beton- und Ingenieurbau Böhlen,1.0,0.9,0.0012,0.0035
 Metall und Stahlbau Krauß,1.0,0.1,0.0002,0.0035
 BG BAUER Spezialtiefbau / SPESA / Brunnenbau Conrad,1.0,0.0,0.0,0.0035
 BUG Verkehrsbau,1.0,0.0,0.0,0.0035
-Gesellschaft für Straßenverkehrssicherung III. Baustellen-Service,1.0,0.0,0.0,0.0035
 B+S Bauwerkserhaltung,1.0,0.0,0.0,0.0035
 Hentschke Bau,1.0,0.0,0.0,0.0035
+Wallstop,1.0,0.0,0.0,0.0035
 Plängsken Brunnenbau,1.0,0.0,0.0,0.0035
 Flocke & Rey Elektroanlagen,1.0,0.0,0.0,0.0035
 BWS Rhein-Neckar,1.0,0.0,0.0,0.0035
-Zeppelin Rental,1.0,0.0,0.0,0.0035
 BiGe VTUS,1.0,0.0,0.0,0.0035
 Hitzblech-Markierung,1.0,0.0,0.0,0.0035
 VSB infra,1.0,0.0,0.0,0.0035
@@ -72,7 +68,6 @@ Mexner,1.0,0.0,0.0,0.0035
 GSV mbH & Co.KG,1.0,0.0,0.0,0.0035
 Fracasso Deutschland,1.0,0.0,0.0,0.0035
 HABAU,1.0,0.0,0.0,0.0035
-RTS road traffic systems,1.0,0.0,0.0,0.0035
 Volkmann & Rossbach,1.0,0.0,0.0,0.0035
 Fechner Verkehrseinrichtungen,1.0,0.0,0.0,0.0035
 Richard Schulz Tiefbau,1.0,0.0,0.0,0.0035
@@ -80,15 +75,14 @@ Richard Schulz Tiefbau,1.0,0.0,0.0,0.0035
 Leiteinrichtungen Hanekamp,1.0,0.0,0.0,0.0035
 tl traffic-lines,1.0,0.0,0.0,0.0035
 REA,1.0,0.0,0.0,0.0035
+Plannerer,1.0,0.0,0.0,0.0035
 Josef Rädlinger Bauunternehmen,1.0,0.0,0.0,0.0035
 s+i Spritzbeton und Injektionstechnik,1.0,0.0,0.0,0.0035
 Pusch Bau,1.0,0.0,0.0,0.0035
 Forst- & Landschaftsbau,1.0,0.0,0.0,0.0035
-GVT Gesellschaft für Verkehrstechnik mbH,1.0,0.0,0.0,0.0035
 Depenbrock,1.0,0.0,0.0,0.0035
 BG Otto Morof / Geiger,1.0,0.0,0.0,0.0035
 TERRASOND,1.0,0.0,0.0,0.0035
-IBOTECH,1.0,0.0,0.0,0.0035
 Actemium Cegelec,1.0,0.0,0.0,0.0035
 MAX STREICHER,1.0,0.0,0.0,0.0035
 Hofschröer,1.0,0.0,0.0,0.0035
@@ -98,6 +92,7 @@ Demler Spezialtiefbau,1.0,0.0,0.0,0.0035
 Adam Hörnig,1.0,0.0,0.0,0.0035
 BG BeMo Tunnelling / J. Rädlinger / Subterra / Stutz,1.0,0.0,0.0,0.0035
 Rask Brandenburg,1.0,0.0,0.0,0.0035
+AS Geo-Umwelt-Technik,1.0,0.0,0.0,0.0035
 BG ITG,1.0,0.0,0.0,0.0035
 Bauunternehmung Glöckle Hoch- und Tiefbau,1.0,0.0,0.0,0.0035
 Bilfinger ISP Germany,1.0,0.0,0.0,0.0035
@@ -113,24 +108,25 @@ FUCHS Bau,1.0,0.0,0.0,0.0035
 AGK Kampfmittelbergung e.K.,1.0,0.0,0.0,0.0035
 Geiger Bauwerksanierung,1.0,0.0,0.0,0.0035
 GRÖTZ,1.0,0.0,0.0,0.0035
+Pfnür Verkehrstechnik,1.0,0.0,0.0,0.0035
 Glass,1.0,0.0,0.0,0.0035
 BG: Geiger,1.0,0.0,0.0,0.0035
 Strassing,1.0,0.0,0.0,0.0035
-ZSB Zwickauer Sonderstahlbau,0.7,0.0,0.0,0.0024
-Fritz Meyer,0.7,0.0,0.0,0.0023
-BiGe GP Spezialtiefbau,0.5,1.5,0.0026,0.0017
-BiGe Yunex,0.5,0.9,0.0016,0.0017
-LB Elektro- und Verkehrsanlagenbau,0.5,0.9,0.0016,0.0017
-J. Friedrich Storz Verkehrswegebau,0.5,0.0,0.0,0.0017
-Hans Bodner Baugesellschaft mbH & Co.,0.5,0.0,0.0,0.0017
-BG SBI Siemke / Eggers Umwelttechnik,0.5,0.0,0.0,0.0017
-EGGERS Umwelttechnik,0.5,0.0,0.0,0.0017
-BG: J.RädlingerBauunternehmenGmbH+BergerBauSE,0.5,0.0,0.0,0.0017
-Hartleb Stahl- u. Anlagenbau,0.5,0.0,0.0,0.0017
-MCE,0.5,0.0,0.0,0.0017
-VÖLKMANN Straßen und Ingenieurbau,0.5,0.0,0.0,0.0017
-Donges SteelTec,0.5,0.0,0.0,0.0017
-BiGe Arlt Bauunternehmen,0.3,1.3,0.0023,0.0012
+Fritz Meyer,0.7,0.0,0.0,0.0024
+BiGe GP Spezialtiefbau,0.5,1.5,0.0022,0.0018
+BiGe Yunex,0.5,0.9,0.0014,0.0018
+LB Elektro- und Verkehrsanlagenbau,0.5,0.9,0.0014,0.0018
+J. Friedrich Storz Verkehrswegebau,0.5,0.0,0.0,0.0018
+Hans Bodner Baugesellschaft mbH & Co.,0.5,0.0,0.0,0.0018
+BG SBI Siemke / Eggers Umwelttechnik,0.5,0.0,0.0,0.0018
+EGGERS Umwelttechnik,0.5,0.0,0.0,0.0018
+BG: J.RädlingerBauunternehmenGmbH+BergerBauSE,0.5,0.0,0.0,0.0018
+Hartleb Stahl- u. Anlagenbau,0.5,0.0,0.0,0.0018
+SCHACHTBAU NORDHAUSEN,0.5,0.0,0.0,0.0018
+MCE,0.5,0.0,0.0,0.0018
+VÖLKMANN Straßen und Ingenieurbau,0.5,0.0,0.0,0.0018
+Donges SteelTec,0.5,0.0,0.0,0.0018
+BiGe Arlt Bauunternehmen,0.3,1.3,0.0019,0.0012
 BieGe Fritz Meyer,0.3,0.0,0.0,0.0012
 Gebr. Schmidt Bauunternehmen,0.3,0.0,0.0,0.0012
 BiGe Fritz Meyer,0.3,0.0,0.0,0.0012

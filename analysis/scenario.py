@@ -10,7 +10,7 @@ BASE = dict(svik_2026=3250, svik_2027=2900, cut_1201=1980, bridge_share=0.3, law
 def multi_year_share():
     r = json.loads((ROOT / "data" / "results.json").read_text())
     wt = r["federal_works_by_type"]
-    tot = sum(v["lots"] for v in wt.values())
+    tot = sum(v["lots"] for k, v in wt.items() if k != "traffic safety, monitoring, checks")  # bridge works only
     return round(wt["replacement or new build"]["lots"] / tot, 3)
 
 

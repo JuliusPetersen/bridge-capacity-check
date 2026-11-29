@@ -69,10 +69,12 @@ def buyer_type(b):
 
 
 WORK_TYPES = [
-    ("replacement or new build", r"ersatzneubau|\benb\b|neubau|ersatzbau|erneuerung|ern\.|abbruch und neubau"),
+    # safety first: "Verkehrssicherung Ersatzneubau BW 57" is a traffic safety lot, not the bridge works.
+    # "BMP" in titles means Brückenmodernisierungsprogramm, not monitoring.
+    ("traffic safety, monitoring, checks", r"verkehrssich|monitoring|notunterst|prüf|messung|schadstoff|sigeko"),
+    ("replacement or new build", r"ersatzneubau|\benb\b|neubau|ersatzbau|erneuerung|ern\.|rückbau|abbruch"),
     ("repair and strengthening", r"instandsetz|sanier|erhaltung|ertüchtig|verstärk|\bbri\b|grundinstand|fahrbahnplatte|"
                                  r"kappen|überbau|lager|übergangskonstr|ükon?|korrosionsschutz|beschichtung"),
-    ("monitoring, safety, other", r"verkehrssicher|monitoring|\bbmp\b|notunterst|prüf|messung|schadstoff|rückbau|abbruch"),
 ]
 
 
@@ -216,7 +218,7 @@ def main():
                  "count_share": round(cnt[g] / total_c, 4)} for g in cnt]
         rows.sort(key=lambda r: (-r["lots"], -(r["value_m"] or 0)))
         return rows, total_v
-    fed_rows, fed_total = shares([l for l in fed if l["wtype"] != "monitoring, safety, other"])
+    fed_rows, fed_total = shares([l for l in fed if l["wtype"] != "traffic safety, monitoring, checks"])
     res["federal_winners_top"] = fed_rows[:15]
     res["federal_winner_count"] = len(fed_rows)
     vs = [r["value_share"] for r in fed_rows if r["value_share"]]
